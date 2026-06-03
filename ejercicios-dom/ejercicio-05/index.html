@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ejercicio DOM 05 - Albums</title>
+    <script src="script.js" defer></script>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #1a1a2e;
+        color: #eee;
+        min-height: 100vh;
+        padding: 40px 20px;
+      }
+
+      h1 {
+        text-align: center;
+        font-size: 2rem;
+        margin-bottom: 10px;
+        color: #e94560;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+      }
+
+      .subtitle {
+        text-align: center;
+        color: #aaa;
+        margin-bottom: 40px;
+        font-size: 0.95rem;
+      }
+
+      #album-list {
+        list-style: none;
+        max-width: 600px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+
+      #album-list li {
+        background: #16213e;
+        border-left: 5px solid #e94560;
+        padding: 18px 24px;
+        border-radius: 6px;
+        font-size: 1.1rem;
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        transition: transform 0.2s, background 0.2s;
+        cursor: default;
+      }
+
+      #album-list li:hover {
+        transform: translateX(6px);
+        background: #0f3460;
+      }
+
+      .album-number {
+        font-size: 1.4rem;
+        font-weight: bold;
+        color: #e94560;
+        min-width: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>🎸 Metal Albums</h1>
+    <p class="subtitle">Los mejores álbumes del metal de todos los tiempos</p>
+    <ul id="album-list"></ul>
+  </body>
+</html>
